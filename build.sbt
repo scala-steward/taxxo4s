@@ -1,5 +1,5 @@
 val tapirVersion = "1.14.5"
-val sttpVersion = "4.1.6"
+val sttpVersion = "4.2.0"
 val jsoniterVersion = "2.45.0"
 val repoUrl = uri("https://github.com/stivens/taxxo4s")
 
